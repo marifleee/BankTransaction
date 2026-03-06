@@ -1,0 +1,10 @@
+IR
+JP
+CA
+CU
+IT
+GB
+SD
+MM
+VE
+YE
